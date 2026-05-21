@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Listado de Libros</title>
+    <link rel="icon" href="images/andresmanjonlogo1.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <img class="centro" src="images/andresmanjonlogo2.png" width="150" height="50">
+
+        <ul>
+            <li><a href="inicio.html">Inicio</a></li>
+            <li><a href="biblioteca.html">Biblioteca</a></li>
+            <li><a href="peticion.html">Petición</a></li>
+            <li><a href="perfil.html">Mi Perfil</a></li>
+            <a href="index.html"><button type="button" class="btn">Cerrar Sesión</button></a>
+
+        </ul>
+    </nav>
+
+    <div class="search-container">
+        <input type="text" id="searchInput" onkeyup="filterTable()" placeholder="Buscar por título, autor o editorial...">
+    </div>
+    
+    <table>
+        <tr>
+            <th>Título</th>
+            <th>Autor/a</th>
+            <th>Editorial</th>
+            <th>ISBN</th>
+            <th>Clasificación</th>
+        </tr>
+        <tr>
+            <td>¡Buenos Días!</td>
+            <td>Asunción Lissón</td>
+            <td>La Galera, Colección Poquito a Poco</td>
+            <td>978‑84‑246‑0659‑6</td>
+            <td><img src="images\infantily1ciclo.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>¡Caramba con los amigos!</td>
+            <td>Ricardo Alcántara</td>
+            <td>Combel Editorial, Caballo Alado - Al Trote</td>
+            <td>978-84-7864-474-2</td>
+            <td><img src="images\infantily1ciclo.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>¡Cómo brilla el mar!</td>
+            <td>Mercè Company Gonzalez</td>
+            <td>Ediciones SM, Colección Nanabunilda</td>
+            <td>978-84-348-3663-1</td>
+            <td><img src="images\infantily1ciclo.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>¡Crea!</td>
+            <td>Román Belmonte Andújar</td>
+            <td>Amigos del Papel</td>
+            <td>978-84-948085-7-9</td>
+            <td><img src="images\infantily1ciclo.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>¡Cuánto me quieren!</td>
+            <td>Alejandra Vallejo-Nágera</td>
+            <td>Alfaguara</td>
+            <td>978‑84‑204‑6464‑0</td>
+            <td><img src="images\infantily1ciclo.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>¡¡¡PAPÁÁÁ!!!</td>
+            <td>Carles Cano</td>
+            <td>Anaya</td>
+            <td>978‑84‑698‑8561‑1</td>
+            <td><img src="images\2y3ciclo.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>¡Cómo molo!</td>
+            <td>Elvira Lindo</td>
+            <td>Alfaguara</td>
+            <td>978‑84‑204‑5856‑4</td>
+            <td><img src="images\2y3ciclo.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>¡Corre, Sebastián, Corre!</td>
+            <td>Juan Kruz Igerabide</td>
+            <td>Círculo de Lectores</td>
+            <td>978‑84‑6722‑166‑4</td>
+            <td><img src="images\2y3ciclo.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>¡Cumpleaños feliz!</td>
+            <td>Carmen Vázquez-Vigo</td>
+            <td>Bruño</td>
+            <td>978‑84‑216‑2081‑6</td>
+            <td><img src="images\2y3ciclo.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>¡Encerrados en clase!</td>
+            <td>Miquel Capó y Haizea M. Zubieta</td>
+            <td>Montena</td>
+            <td>978‑84‑18318‑91‑7</td>
+            <td><img src="images\2y3ciclo.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Descubrir el mundo: La Selva</td>
+            <td>Varios Autores</td>
+            <td>National Geographic</td>
+            <td>978‑84‑8298‑612‑8</td>
+            <td><img src="images\animalesnaturaleza.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>El Sistema Solar</td>
+            <td>Gaby Goldsack</td>
+            <td>Ediciones SM</td>
+            <td>978‑84‑675‑3394‑1</td>
+            <td><img src="images\animalesnaturaleza.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>La capa de Ozono</td>
+            <td>Tony Hare</td>
+            <td>Ediciones SM, Colección Tierra Viva</td>
+            <td>978‑84‑348‑3260‑2</td>
+            <td><img src="images\animalesnaturaleza.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Animales desaparecidos</td>
+            <td>Claude Delafosse</td>
+            <td>Ediciones SM, Colección Mundo Maravilloso</td>
+            <td>978‑84‑675‑5220‑1</td>
+            <td><img src="images\animalesnaturaleza.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Salvemos la Tierra</td>
+            <td>Jonathon Porritt</td>
+            <td>Círculo de Lectores</td>
+            <td>978‑84‑226‑3746‑2</td>
+            <td><img src="images\animalesnaturaleza.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Ecoeducación</td>
+            <td>Mario Gomboli</td>
+            <td>Bruño</td>
+            <td>978‑84‑216‑3287‑1</td>
+            <td><img src="images\valores.png" width="20" height="20"></td>
+        </tr>
+         <tr>
+            <td>Cuentos de Todos los Colores</td>
+            <td>Aro Sáinz de la Maza y Josep M. Hernández Ripoll</td>
+            <td>RBA Libros</td>
+            <td>978‑84‑7871‑123‑9</td>
+            <td><img src="images\valores.png" width="20" height="20"></td>
+        </tr>
+         <tr>
+            <td>Tu primer VOX de Cuentos del Mundo</td>
+            <td>Marie-Pierre Levallois</td>
+            <td>VOX</td>
+            <td>978‑84‑8332‑605‑3</td>
+            <td><img src="images\valores.png" width="20" height="20"></td>
+        </tr>
+         <tr>
+            <td>Niños y Niñas del Mundo</td>
+            <td>Núria Roca</td>
+            <td>Edebé</td>
+            <td>978‑84‑236‑7768‑9</td>
+            <td><img src="images\valores.png" width="20" height="20"></td>
+        </tr>
+         <tr>
+            <td>Mandela</td>
+            <td>Alain Blondel</td>
+            <td>Intermón</td>
+            <td>978‑84‑921977‑8‑1</td>
+            <td><img src="images\valores.png" width="20" height="20"></td>
+        </tr>
+          </tr>
+         <tr>
+            <td>Tristeza</td>
+            <td>Ana Serna Vara</td>
+            <td>Susaeta Ediciones</td>
+            <td>978‑84‑677‑7422‑1</td>
+            <td><img src="images\emociones.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Miedo</td>
+            <td>Ana Serna Vara</td>
+            <td>Susaeta Ediciones</td>
+            <td>978‑84‑677‑7426‑9</td>
+            <td><img src="images\emociones.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Alegría</td>
+            <td>Ana Serna Vara</td>
+            <td>Susaeta Ediciones</td>
+            <td>978‑84‑677‑7422‑1</td>
+            <td><img src="images\emociones.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Enfado</td>
+            <td>Ana Serna Vara</td>
+            <td>Susaeta Ediciones</td>
+            <td>978‑84‑677‑7425‑2</td>
+            <td><img src="images\emociones.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Sinceridad</td>
+            <td>Violeta Monreal</td>
+            <td>Editorial Gaviota</td>
+            <td>978‑84‑392‑0890‑7</td>
+            <td><img src="images\emociones.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Las chicas son guerreras</td>
+            <td>Irene Cívico y Sergio Parra</td>
+            <td>Montena</td>
+            <td>978‑84‑9043‑654‑7</td>
+            <td><img src="images\igualdad.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Inventoras y sus inventos</td>
+            <td>Aitziber López-Lozano</td>
+            <td>Flamboyant</td>
+            <td>978‑84‑947432‑3‑8</td>
+            <td><img src="images\igualdad.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Luchadoras</td>
+            <td>Cristina Serret Alonso</td>
+            <td>Shackleton Kids</td>
+            <td>978‑84‑1361‑011‑5</td>
+            <td><img src="images\igualdad.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>No me cuentes cuentos</td>
+            <td>Varios Autores</td>
+            <td>Montena</td>
+            <td>978‑84‑17922‑29‑0</td>
+            <td><img src="images\igualdad.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Mujeres exploradoras</td>
+            <td>Riccardo Francaviglia y Margherita Sgarlata</td>
+            <td>VV Kids</td>
+            <td>978‑84‑682‑6971‑9</td>
+            <td><img src="images\igualdad.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Students in space</td>
+            <td>Craig Wright</td>
+            <td>Oxford University Press</td>
+            <td>978‑01-944-0099‑2</td>
+            <td><img src="images\ingles.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Best friends in Fairyland</td>
+            <td>Daisy Meadows</td>
+            <td>Scholastic</td>
+            <td>978‑05-452-2293-8</td>
+            <td><img src="images\ingles.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Monster Party</td>
+            <td>Parragon Books</td>
+            <td>Parragon</td>
+            <td>978‑14-723-1018‑7</td>
+            <td><img src="images\ingles.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>The Birthday Cake</td>
+            <td>Alex Lane</td>
+            <td>Oxford University Press</td>
+            <td>978‑01-983-0092‑2</td>
+            <td><img src="images\ingles.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Billy the Kid</td>
+            <td>Ruth Miskin y Gill Munton</td>
+            <td>Oxford University Press</td>
+            <td>978‑01-983-8679‑7</td>
+            <td><img src="images\ingles.png" width="20" height="20"></td>
+        </tr>
+         <tr>
+            <td>¡Qué Cosas!</td>
+            <td>Edith Schreiber‑Wicke</td>
+            <td>Ediciones SM, El Barco de Vapor - Serie Naranja</td>
+            <td>978‑84‑348‑3677‑8</td>
+            <td><img src="images\colecciones.png" width="20" height="20"></td>
+        </tr>
+         <tr>
+            <td>¡Una de Piratas!</td>
+            <td>José Luis Alonso de Santos</td>
+            <td>Ediciones SM, El Barco de Vapor - Serie Naranja</td>
+            <td>978‑84‑348‑7062‑8</td>
+            <td><img src="images\colecciones.png" width="20" height="20"></td>
+        </tr>
+         <tr>
+            <td>4 años, 6 meses y 3 días después</td>
+            <td>Emmanuel Bourdier</td>
+            <td>Editorial Edelvives</td>
+            <td>978‑84‑263‑6694‑8</td>
+            <td><img src="images\colecciones.png" width="20" height="20"></td>
+        </tr>
+         <tr>
+            <td>A vueltas con mi nombre</td>
+            <td>Alice Vieira</td>
+            <td>Ediciones SM, El Barco de Vapor - Serie Roja</td>
+            <td>978‑84‑348‑3090‑5</td>
+            <td><img src="images\colecciones.png" width="20" height="20"></td>
+        </tr>
+         <tr>
+            <td>Abdel</td>
+            <td>Enrique Páez</td>
+            <td>Ediciones SM, El Barco de Vapor - Serie Roja</td>
+            <td>978‑84‑675‑7785‑3</td>
+            <td><img src="images\colecciones.png" width="20" height="20"></td>
+        </tr>
+         <tr>
+            <td>Madera ¡Desechos!</td>
+            <td>Veronica Bonar</td>
+            <td>Edelvives</td>
+            <td>978‑84‑263‑2636‑2</td>
+            <td><img src="images\comics.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Asterix, El Galo</td>
+            <td>René Goscinny y Albert Uderzo</td>
+            <td>Editorial Salvat (El País)</td>
+            <td>978-84-666-4807-6</td>
+            <td><img src="images\comics.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Belfy y Lillibit 4</td>
+            <td>Pepe Gálvez y Manuel Vázquez</td>
+            <td>Ediciones Forum</td>
+            <td>978-84-666-5014-7</td>
+            <td><img src="images\comics.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>>Belfy y Lillibit 6></td>
+            <td>Pepe Gálvez y Manuel Vázquez</td>
+            <td>Ediciones Forum</td>
+            <td>978-84-666-5017-8</td>
+            <td><img src="images\comics.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Breve Historia de Aragón</td>
+            <td>José Antonio Parrilla y José Antonio Muñiz</td>
+            <td>Grupo Nono-Art</td>
+            <td>978‑84‑500‑9759‑7</td>
+            <td><img src="images\comics.png" width="20" height="20"></td>
+        </tr>
+        <tr>
+            <td>Musicando con... Rossini y la Cenicienta</td>
+            <td>Montse Sanuy</td>
+            <td>Susaeta Ediciones</td>
+            <td>978‑84‑305‑4584‑1</td>
+            <td><img src="images\musica.png" width="20" height="20"></td>
+        </tr>
+         <tr>
+            <td>Musicando con... Beethoven y Fidelio</td>
+            <td>Montse Sanuy</td>
+            <td>Susaeta Ediciones</td>
+            <td>978‑84‑305‑4582‑7</td>
+            <td><img src="images\musica.png" width="20" height="20"></td>
+        </tr>
+         <tr>
+            <td>Musicando con… Chopin y Las Sílfides</td>
+            <td>Montse Sanuy</td>
+            <td>Susaeta Ediciones</td>
+            <td>978‑84‑305‑6687‑7</td>
+            <td><img src="images\musica.png" width="20" height="20"></td>
+        </tr>
+         <tr>
+            <td>Musicando con… Verdi y Aida</td>
+            <td>Montse Sanuy</td>
+            <td>Susaeta Ediciones</td>
+            <td>978‑84‑305‑6135‑3</td>
+            <td><img src="images\musica.png" width="20" height="20"></td>
+        </tr>
+         <tr>
+            <td>Musicando con… Strauss y El Murciélago</td>
+            <td>Montse Sanuy</td>
+            <td>Susaeta Ediciones</td>
+            <td>978‑84‑305‑6686‑0</td>
+            <td><img src="images\musica.png" width="20" height="20"></td>
+        </tr>
+    </table>
+    <script>
+        function filterTable() {
+            var input = document.getElementById('searchInput').value.toLowerCase().trim();
+            var checkboxes = document.querySelectorAll('input[name="category"]');
+            var selected = Array.prototype.filter.call(checkboxes, function(ch){ return ch.checked; }).map(function(ch){ return ch.value; });
+            var table = document.querySelector('table');
+            var rows = table.getElementsByTagName('tr');
+            for (var i = 1; i < rows.length; i++) {
+                var tds = rows[i].getElementsByTagName('td');
+                if (tds.length === 0) continue;
+                var text = (tds[0].textContent + ' ' + tds[1].textContent + ' ' + tds[2].textContent).toLowerCase();
+                var matchesText = input === '' || text.indexOf(input) > -1;
+                var matchesCat = false;
+                if (selected.length === 0) {
+                    matchesCat = true;
+                } else {
+                    var img = tds[4].querySelector('img');
+                    if (img) {
+                        var src = img.getAttribute('src').toLowerCase();
+                        for (var j = 0; j < selected.length; j++) {
+                            if (src.indexOf(selected[j].toLowerCase()) > -1) { matchesCat = true; break; }
+                        }
+                    }
+                }
+                rows[i].style.display = (matchesText && matchesCat) ? '' : 'none';
+            }
+        }
+        document.addEventListener('DOMContentLoaded', filterTable);
+    </script>
+</body>
+
+
+
+
+</html>

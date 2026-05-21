@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Petición de Libros</title>
+    <link rel="icon" href="images/andresmanjonlogo1.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <img class="centro" src="images/andresmanjonlogo2.png" width="150" height="50">
+
+        <ul>
+            <li><a href="inicio.html">Inicio</a></li>
+            <li><a href="biblioteca.php">Biblioteca</a></li>
+            <li><a href="peticion.html">Petición</a></li>
+            <li><a href="perfil.html">Mi Perfil</a></li>
+            <a href="index.html"><button type="button" class="btn">Cerrar Sesión</button></a>
+
+        </ul>
+    </nav>
+
+
+<div class="container">
+
+    <h1>Petición de Libros</h1>
+    <form action="procesar_peticion.php" method="post">
+        <label for="titulo">Título del Libro:</label>
+        <input type="text" id="titulo" name="titulo" required>
+
+        <label for="autor">Autor del Libro:</label>
+        <input type="text" id="autor" name="autor" required>
+
+        <label for="razon">Razón de la Petición:</label>
+        <textarea id="razon" name="razon" rows="4" required></textarea>
+
+        <button type="submit">Enviar Petición</button>
+    </form>
+</div>
+
+
+</body>
+
+
+
+
+</html>
